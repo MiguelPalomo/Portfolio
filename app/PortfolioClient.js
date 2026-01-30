@@ -152,8 +152,6 @@ export default function PortfolioClient({ projects }) {
                     maxWidth: '600px',
                     margin: '0 auto 2rem'
                 }}>
-                    Crafting digital experiences with precision and passion.
-                    Here is a glimpse into my creative world.
                 </p>
             </section>
 
