@@ -51,7 +51,16 @@ const projects = [
       "Seguimiento de Salud: Trackers integrados de agua, peso y pasos (podómetro)."
     ],
     stack: ["React Native", "Expo", "TypeScript", "Node.js", "AsyncStorage", "Reanimated", "Jest"],
-    images: ["/window.svg", "/next.svg", "/globe.svg"],
+    images: [
+      "/lockIn/Screenshot_20260202_131557.png",
+      "/lockIn/Screenshot_20260202_131607.png",
+      "/lockIn/Screenshot_20260202_131638.png",
+      "/lockIn/Screenshot_20260202_131751.png",
+      "/lockIn/Screenshot_20260202_131826.png",
+      "/lockIn/Screenshot_20260202_131925.png",
+      "/lockIn/Screenshot_20260202_131932.png",
+      "/lockIn/Screenshot_20260202_131947.png"
+    ],
   },
 ];
 
