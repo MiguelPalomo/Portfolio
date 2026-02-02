@@ -45,7 +45,7 @@ const projects = [
     name: "Lock In",
     description: "Aplicación móvil integral de Gestión Personal y Fitness. Combina la organización de tareas diarias con un seguimiento exhaustivo de salud (entrenamientos, nutrición, agua, peso).",
     features: [
-      "Gestión de Rutinas: Tareas diarias con reinicio automático (3:00 AM).",
+      "Gestión de Rutinas: Tareas diarias, mensuales o puntuales con reinicio automático.",
       "Módulo de Nutrición: Registro de comidas, calculadora de macros y base de datos de alimentos.",
       "Entrenamientos Inteligentes: Generador de rutinas personalizado y modo entrenamiento en tiempo real.",
       "Seguimiento de Salud: Trackers integrados de agua, peso y pasos (podómetro)."
