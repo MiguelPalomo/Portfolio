@@ -13,7 +13,7 @@ export default function PrivacyPolicy() {
                 ← Back to Portfolio
             </Link>
 
-            <h1 className={styles.title}>Privacy Policy</h1>
+            <h1 className={styles.title}>PIXEL HEADS - Privacy Policy - Miguel Palomo</h1>
 
             <div className={styles.section}>
                 <h2 className={styles.heading}>1. Safety Warning</h2>
