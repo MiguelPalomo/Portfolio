@@ -2,8 +2,8 @@ import styles from './privacy.module.css';
 import Link from 'next/link';
 
 export const metadata = {
-    title: 'Privacy Policy - Google Play App',
-    description: 'Privacy Policy for our mobile application.',
+    title: 'PIXEL HEADS - Privacy Policy',
+    description: 'Privacy Policy for PIXEL HEADS. Miguel Palomo',
 };
 
 export default function PrivacyPolicy() {
